@@ -69,7 +69,7 @@ export default function Certificates() {
                 <div className="w-full h-full relative border-2 border-black bg-white overflow-hidden">
                   {cert.image ? (
                     <Image
-                      src={cert.image}
+                      src={`${process.env.NODE_ENV === 'production' ? '/My-Portofolio' : ''}${cert.image}`}
                       alt={cert.name || "Certificate"}
                       fill
                       className="object-contain p-2 grayscale group-hover:grayscale-0 transition-all duration-300"
@@ -126,7 +126,7 @@ export default function Certificates() {
                 >
                   {selectedCert.image ? (
                     <Image
-                      src={selectedCert.image}
+                      src={`${process.env.NODE_ENV === 'production' ? '/My-Portofolio' : ''}${selectedCert.image}`}
                       alt={selectedCert.name}
                       fill
                       className="object-contain p-4"

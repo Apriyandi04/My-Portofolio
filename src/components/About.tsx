@@ -25,7 +25,7 @@ export default function About() {
             <div className="bg-white p-4 pb-12 neo-border neo-shadow-hover transform -rotate-6 hover:rotate-0 transition-transform duration-300 w-72 md:w-96">
               <div className="w-full h-64 md:h-80 neo-border overflow-hidden relative">
                 <Image
-                  src="/profile.jpeg"
+                  src={`${process.env.NODE_ENV === 'production' ? '/My-Portofolio' : ''}/profile.jpeg`}
                   alt="Foto Profil Aril Apriyandi Wibowo"
                   fill
                   className="object-cover grayscale hover:grayscale-0 transition-all duration-500"
