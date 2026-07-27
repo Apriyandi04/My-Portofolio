@@ -59,7 +59,7 @@ export default function Testimonials() {
                 ))}
               </div>
               
-              <p className="text-xl font-bold mb-8 italic">"{testi.text}"</p>
+              <p className="text-xl font-bold mb-8 italic">&quot;{testi.text}&quot;</p>
               
               <div className="flex items-center gap-4 mt-auto border-t-4 border-dashed border-[var(--color-neo-black)] pt-6">
                 <div className="bg-[var(--color-neo-blue)] rounded-full text-white">
