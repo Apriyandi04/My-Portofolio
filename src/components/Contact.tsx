@@ -48,7 +48,7 @@ export default function Contact() {
               <div className="min-w-0 flex-1">
                 <h3 className="text-xl font-black uppercase mb-1">{t.email}</h3>
                 <a href="mailto:arilapriyandi@email.com" className="font-bold text-sm sm:text-base md:text-lg hover:underline break-words">
-                  arilapriyandi@email.com
+                  ariel180319@email.com
                 </a>
               </div>
             </div>
@@ -59,7 +59,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="text-xl font-black uppercase mb-1">{t.phone}</h3>
-                <p className="font-bold text-lg">+62 812 3456 7890</p>
+                <p className="font-bold text-lg">+62 821 2322 8822</p>
               </div>
             </div>
           </motion.div>

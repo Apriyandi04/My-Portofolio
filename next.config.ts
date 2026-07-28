@@ -1,11 +1,13 @@
 import type { NextConfig } from "next";
 
+const isProd = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
   output: "export",
   images: {
     unoptimized: true,
   },
-  basePath: "/My-Portofolio", // Sesuaikan dengan nama repository Anda
+  basePath: isProd ? "/My-Portofolio" : "",
 };
 
 export default nextConfig;

@@ -78,7 +78,7 @@ export default function Hero() {
           <a href="#projects" className="bg-[var(--color-neo-blue)] text-white px-6 md:px-10 py-4 font-black text-lg md:text-xl uppercase neo-border neo-shadow transition-all hover:neo-shadow-hover hover:bg-[var(--color-neo-yellow)] hover:text-black">
             {t.viewWork}
           </a>
-          <a href="https://wa.me/628123456789112" target="_blank" rel="noreferrer" className="bg-[var(--color-neo-green)] text-black px-6 md:px-10 py-4 font-black text-lg md:text-xl uppercase flex items-center justify-center gap-3 neo-border neo-shadow transition-all hover:neo-shadow-hover hover:bg-[var(--color-neo-pink)] hover:text-white">
+          <a href="https://wa.me/6282123228822" target="_blank" rel="noreferrer" className="bg-[var(--color-neo-green)] text-black px-6 md:px-10 py-4 font-black text-lg md:text-xl uppercase flex items-center justify-center gap-3 neo-border neo-shadow transition-all hover:neo-shadow-hover hover:bg-[var(--color-neo-pink)] hover:text-white">
             <MessageCircle size={24} />
             {t.chatWa}
           </a>

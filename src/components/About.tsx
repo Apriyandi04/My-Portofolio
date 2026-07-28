@@ -69,7 +69,7 @@ export default function About() {
                 <div className="min-w-0 flex-1">
                   <p className="text-sm font-bold opacity-70">{t.email}</p>
                   <a href="mailto:arilapriyandi@email.com" className="font-bold hover:underline break-words text-sm sm:text-base">
-                    arilapriyandi@email.com
+                    ariel180319@email.com
                   </a>
                 </div>
               </div>
